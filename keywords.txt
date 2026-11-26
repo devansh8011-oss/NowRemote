@@ -1,0 +1,9 @@
+NowRemote	KEYWORD1
+NowValue	KEYWORD1
+begin	KEYWORD2
+myMAC	KEYWORD2
+setMAC	KEYWORD2
+send	KEYWORD2
+available	KEYWORD2
+receive	KEYWORD2
+failsafe	KEYWORD2
